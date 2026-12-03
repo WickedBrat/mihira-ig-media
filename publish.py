@@ -34,7 +34,7 @@ POSTS = HERE.parent
 README = POSTS / "README.md"
 POSTED_LOG = POSTS.parent / "posted.md"
 OUT = HERE / "out"
-GRAPH = "https://graph.facebook.com/v25.0"
+GRAPH = "https://graph.facebook.com/v27.0"
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
 ROW = re.compile(r"^\| (\d{4}-\d{2}-\d{2}) \| ([^|]+?)/ \|(.*)\| ([^|]*?) \|\s*$")
 
